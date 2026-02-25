@@ -1,0 +1,1598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns10111010101" textdirection="ltr" device="false" fontscale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="unified">
+  <layouts>
+    <layout name="npnxnanbsnfns10111010101" font="Museo 500" controllayout="npnxnanbsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="pxabnsnfns10111010101" font="Museo 500" controllayout="pxabnsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="npxnabnsnfns10111010101" font="Museo 500" controllayout="npxnabnsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="npnxnanbnsnfns10111010101" font="Museo 500" controllayout="npnxnanbnsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="pxabnsnfns10111010100" font="Museo 500" controllayout="pxabnsnfns10111010100" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="npxnanbnsnfns10111010101" font="Museo 500" controllayout="npxnanbnsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="pnxabnsnfns10111010101" font="Museo 500" controllayout="pnxabnsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+    <layout name="pxnanbnsnfns10111010101" font="Museo 500" controllayout="pxnanbnsnfns10111010101" colorscheme="pxabnsnfns10111010101" string_table="pxabnsnfns10111010101" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="false">
+            <options>
+              <option name="title_text" value="PRIMARY-BM" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="true">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="false" group="linkright" />
+              <listitem name="outline" value="true" group="sidebar" />
+              <listitem name="glossary" value="true" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="remaining" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="free" />
+          <option name="wraplistitems" value="false" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="true">
+            <options>
+              <option name="readonly" value="false" />
+              <option name="readonlyOnce" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="true" />
+          <option name="replay" value="true" />
+          <option name="search" value="false" />
+          <option name="closed_captions" value="false">
+            <options>
+              <option name="font" value="Museo 500" />
+            </options>
+          </option>
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="buttonoptions">
+        <options>
+          <option name="next" value="icon" />
+          <option name="previous" value="icon" />
+          <option name="submit" value="icon" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10111010100">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+    <control_layout name="npxnanbnsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pnxabnsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxnanbnsnfns10111010101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="pxabnsnfns10111010101">
+      <color_group name="HTML">
+        <group_colors>
+          <color name="htmlpage_bg_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="preloader">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFF0000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x316300" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x222222" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x222222" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="scene_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x404040" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x323232" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bottom_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x313131" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x292929" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xAAAAAA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x457E13" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3F8500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_in_tab">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x545454" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6AA242" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x275000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4B8A16" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x494949" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7B7B7B" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x479901" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x366F00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x1B1B1B" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="generic_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="40" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="right_shadow">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x000000" alpha="30" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x254B00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xAFDD82" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2BC400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5300" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="brandhighlight">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x01B0AB" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x1B1B1B" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="overlay_message">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="85" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x323232" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x428C01" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="40" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="pxabnsnfns10111010101">
+      <string id="acc_active">active</string>
+      <string id="check_include">Check to include</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="close">Close</string>
+      <string id="acc_closed_captions">Closed captions. Press the spacebar to toggle captions on and off.</string>
+      <string id="continue">Continue</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="exit">Exit</string>
+      <string id="filter">Filter</string>
+      <string id="finish">FINISH</string>
+      <string id="acc_finish">finish</string>
+      <string id="definition">Definition</string>
+      <string id="acc_definition">definition</string>
+      <string id="glossary">Glosari</string>
+      <string id="terms">Terms</string>
+      <string id="outline">Menu</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="next">NEXT</string>
+      <string id="acc_next">next</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript">Notes</string>
+      <string id="bio">Bio</string>
+      <string id="more_info">More info</string>
+      <string id="closed_captions">Captions</string>
+      <string id="acc_pause">pause</string>
+      <string id="acc_play">play</string>
+      <string id="send_an_email">Send an email</string>
+      <string id="prev">PREV</string>
+      <string id="acc_previous">previous</string>
+      <string id="question_list">Question List</string>
+      <string id="acc_replay">replay</string>
+      <string id="resources">Resources</string>
+      <string id="acc_resources">resources</string>
+      <string id="restart">Semula</string>
+      <string id="resume">Sambung</string>
+      <string id="search">Search...</string>
+      <string id="acc_search_input">search</string>
+      <string id="search_in">Search in:</string>
+      <string id="search_results">Search Results</string>
+      <string id="acc_skipnavigation">Skip navigation. Press enter to return to the slide.</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="submitall">SUBMIT ALL</string>
+      <string id="acc_submitall">submit all</string>
+      <string id="submit">SUBMIT</string>
+      <string id="acc_submit">submit</string>
+      <string id="acc_volume">volume</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Museo 500">
+      <files>
+        <file bold="false" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+    <font name="Arial">
+      <files>
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.6FCmakf3qAU" displaytext="INDEKS" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6FCmakf3qAU.5rwuocQK9fQ" displaytext="Pengenalan" expand="false" type="slide" />
+            <slidelink slideid="_player.6FCmakf3qAU.5xWpTke3asZ" displaytext="Menu Utama" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5u5na7KTb2T" displaytext="TOPIK 1&amp;2" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5u5na7KTb2T.6T5yz1vG9Rv" displaytext="Kebersihan, Alam Sekitar &amp; Gaya Hidup Manusia" expand="false" type="slide" />
+            <slidelink slideid="_player.5u5na7KTb2T.6revLBoq4nk" displaytext="Hasil Pembelajaran" expand="false" type="slide" />
+            <slidelink slideid="_player.5u5na7KTb2T.6KnjrIuwzSL" displaytext="Menu" expand="false" type="slide" />
+            <slidelink slideid="_player.6TFer2MDm7U" displaytext="Tonton &amp; Pelajari" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6TFer2MDm7U.5nAro00h547" displaytext="Animasi" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.6RuW8uuJgaZ" displaytext=" Kebersihan &amp; Alam Sekitar" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.6TDjfbab6Hk" displaytext="Kesihatan Dan Kebersihan Badan" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.5pBzCfhJMFS" displaytext="Menguruskan Sisa Pepejal" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.63ASXjZy3DC" displaytext="Boleh Dikitar Semula &amp; Tidak Boleh Dikitar Semula" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.6lUHccnHVqB" displaytext="Pembuangan Sampah Merata-Rata" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.5cbrdlsCNdh" displaytext="Mitos 1" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.6iIpRy1rYwa" displaytext="Kebersihan Alam Sekitar" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.5WsW1yziIBU" displaytext="Menguruskan Sisa Pepejal 2" expand="false" type="slide" />
+                <slidelink slideid="_player.6TFer2MDm7U.5nr57tWylcd" displaytext="Mitos 2" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6qwcFBSS58x" displaytext="Aktiviti" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6qwcFBSS58x.6mOEqilrjIH" displaytext="Bersihkan Taman" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.679aRTZg11S" displaytext="Gamifikasi" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.679aRTZg11S.6lzLkxKwFZM" displaytext="Raja Penalti" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5VoYnKcVXbl" displaytext="Penilaian" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5VoYnKcVXbl.6CsZDozpbN2" displaytext="Kuiz" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6YtEWldPxTl" displaytext="Kesimpulan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6YtEWldPxTl.63tconqn9xF" displaytext="Nota Penting" expand="false" type="slide" />
+                <slidelink slideid="_player.6YtEWldPxTl.5uPO0T42aPC" displaytext="Peta Minda 1" expand="false" type="slide" />
+                <slidelink slideid="_player.6YtEWldPxTl.6GZkIEUSnG3" displaytext="Peta Minda 2" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6C5IcDZq7uH" displaytext="Video Rujukan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6C5IcDZq7uH.5uBhm6zzE9E" displaytext="Video Rujukan" expand="false" type="slide" />
+              </links>
+            </slidelink>
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6PnUBkYkaV5" displaytext="TOPIK 3" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6PnUBkYkaV5.5YR2fbMFcQn" displaytext="Semua Tentang Plastik" expand="false" type="slide" />
+            <slidelink slideid="_player.6PnUBkYkaV5.5VycwWjIKnD" displaytext="Hasil Pembelajaran" expand="false" type="slide" />
+            <slidelink slideid="_player.6PnUBkYkaV5.6BdRm7v7uXL" displaytext="Menu" expand="false" type="slide" />
+            <slidelink slideid="_player.65gPrlNMVk4" displaytext="Tonton &amp; Pelajari" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.65gPrlNMVk4.6dukvbb5sNO" displaytext="Animasi" expand="false" type="slide" />
+                <slidelink slideid="_player.65gPrlNMVk4.6JEwCYl8aKM" displaytext="Sejarah Perkembangan Penciptaan Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.65gPrlNMVk4.6LWPdMg869i" displaytext="Carta Aliran Pemprosesan Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.65gPrlNMVk4.67sODwHzW0o" displaytext="Mitos" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6m8QbaZVAMs" displaytext="Aktiviti" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6m8QbaZVAMs.5by2PCDVR35" displaytext="Blok Mainan" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5wKwtAM7XfU" displaytext="Gamifikasi" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5wKwtAM7XfU.5VUCJh1QVTA" displaytext="Belon Udara" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6USPLpfvtCH" displaytext="Penilaian" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6USPLpfvtCH.5fQcWZXAWAN" displaytext="Kuiz" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.63ZkNeybm8E" displaytext="Kesimpulan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.63ZkNeybm8E.62LqVuUUljI" displaytext="Nota Penting" expand="false" type="slide" />
+                <slidelink slideid="_player.63ZkNeybm8E.6ebIcCyNa5Y" displaytext="Peta Minda" expand="false" type="slide" />
+              </links>
+            </slidelink>
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.60lGYiKH7Ib" displaytext="TOPIK 4" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.60lGYiKH7Ib.6ocvoJkjy02" displaytext="Plastik Dalam Kehidupan Seharian" expand="false" type="slide" />
+            <slidelink slideid="_player.60lGYiKH7Ib.6qmHRvBJBoU" displaytext="Hasil Pembelajaran" expand="false" type="slide" />
+            <slidelink slideid="_player.60lGYiKH7Ib.5qPWU69E4hT" displaytext="Menu" expand="false" type="slide" />
+            <slidelink slideid="_player.5vUQUlngl6q" displaytext="Tonton &amp; Pelajari" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5vUQUlngl6q.6o3TzH3uaNV" displaytext="Animasi" expand="false" type="slide" />
+                <slidelink slideid="_player.5vUQUlngl6q.5YyEvSq9xQo" displaytext="Sifat Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.5vUQUlngl6q.6KAhG46JG6k" displaytext="Kehidupan Tanpa Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.5vUQUlngl6q.5xmlOCMh3dz" displaytext="Kitar Hayat Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.5vUQUlngl6q.5p5P6qgAg8s" displaytext="Mitos" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6WkSqDB8ljy" displaytext="Aktiviti" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6WkSqDB8ljy.6Bm4nHtnAWV" displaytext="Slime DIY" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6bh5IVsbivc" displaytext="Gamifikasi" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6bh5IVsbivc.5jYK3hb0wHn" displaytext="Kembara Hutan" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5lL3Bgyddt3" displaytext="Penilaian" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5lL3Bgyddt3.6SnanxDNpc7" displaytext="Kuiz" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6crzJpGIqBW" displaytext="Kesimpulan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6crzJpGIqBW.6kbqMK5Faqp" displaytext="Nota Penting" expand="false" type="slide" />
+                <slidelink slideid="_player.6crzJpGIqBW.5djR3ZlHdeR" displaytext="Peta Minda" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.69Zdc06Bxl1" displaytext="Video Rujukan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.69Zdc06Bxl1.5YLRKGNOhvP" displaytext="Selamat Untuk Minum" expand="false" type="slide" />
+              </links>
+            </slidelink>
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5mBn64rvjIm" displaytext="TOPIK 5" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5mBn64rvjIm.6YweXX6ZOjP" displaytext="Pengurusan Sisa Pepejal" expand="false" type="slide" />
+            <slidelink slideid="_player.5mBn64rvjIm.6CjmsWpulOY" displaytext="Hasil Pembelajaran" expand="false" type="slide" />
+            <slidelink slideid="_player.5mBn64rvjIm.6PTT2RibxZY" displaytext="Menu" expand="false" type="slide" />
+            <slidelink slideid="_player.6Pj6fXE0QxG" displaytext="Tonton &amp; Pelajari" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6Pj6fXE0QxG.5upECJpEP2m" displaytext="Animasi" expand="false" type="slide" />
+                <slidelink slideid="_player.6Pj6fXE0QxG.6q1OsASEguX" displaytext="Pengasingan Sisa Pepejal" expand="false" type="slide" />
+                <slidelink slideid="_player.6Pj6fXE0QxG.5ycW1ROEHyt" displaytext="Jenis dan Komposisi Sisa Pepejal " expand="false" type="slide" />
+                <slidelink slideid="_player.6Pj6fXE0QxG.64jJiA8UndZ" displaytext="Boleh dikitar semula  Plastik Kertas Kaca Besi Lain-Lain" expand="false" type="slide" />
+                <slidelink slideid="_player.6Pj6fXE0QxG.5bRPSNlpud5" displaytext="Pengurusan Sisa Pepejal Perbandaran" expand="false" type="slide" />
+                <slidelink slideid="_player.6Pj6fXE0QxG.6YSRzl1ifxv" displaytext="Hierarki Pengurusan Sisa Pepejal" expand="false" type="slide" />
+                <slidelink slideid="_player.6Pj6fXE0QxG.6ZCJPgWnybr" displaytext="Mitos" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.65A6Sg1oNPk" displaytext="Aktiviti" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.65A6Sg1oNPk.6aOvBaZdDVh" displaytext="Perbualan Mengenai Sisa Pepejal" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5YeCSkSx8lG" displaytext="Gamifikasi" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5YeCSkSx8lG.6fBMGdTmN50" displaytext="Penjaring Jitu" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5umaVZDeRFd" displaytext="Penilaian" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5umaVZDeRFd.5d0TeHSegnc" displaytext="Kuiz" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5eZ01TEkoc3" displaytext="Kesimpulan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5eZ01TEkoc3.6QAQ4wASdF9" displaytext="Nota Penting" expand="false" type="slide" />
+                <slidelink slideid="_player.5eZ01TEkoc3.5mDQD4kPmVn" displaytext="Peta Minda" expand="false" type="slide" />
+              </links>
+            </slidelink>
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6M3ml446dyL" displaytext="TOPIK 6" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6M3ml446dyL.5zwLJLc9646" displaytext="3R Tanggungjawab Bersama" expand="false" type="slide" />
+            <slidelink slideid="_player.6M3ml446dyL.5VkNKiTUAtJ" displaytext="Hasil Pembelajaran" expand="false" type="slide" />
+            <slidelink slideid="_player.6M3ml446dyL.6aaVYw6vpgM" displaytext="Menu" expand="false" type="slide" />
+            <slidelink slideid="_player.6WtQi3wVGnL" displaytext="Tonton &amp; Pelajari" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6WtQi3wVGnL.6WvnXVqoDnX" displaytext="Animasi" expand="false" type="slide" />
+                <slidelink slideid="_player.6WtQi3wVGnL.5lL7z49iHA7" displaytext="Konsep 3R" expand="false" type="slide" />
+                <slidelink slideid="_player.6WtQi3wVGnL.5pPTnNUczaM" displaytext="Tong Kitar Semula" expand="false" type="slide" />
+                <slidelink slideid="_player.6WtQi3wVGnL.6hep7q7vqgg" displaytext="Proses Kitar Semula Botol Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.6WtQi3wVGnL.5zTtbt2Hffi" displaytext="Mengenai Plastik" expand="false" type="slide" />
+                <slidelink slideid="_player.6WtQi3wVGnL.5vSD2EtXlRq" displaytext="Mitos" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6a3lTUZaScY" displaytext="Aktiviti" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6a3lTUZaScY.6cgr1g3xGVa" displaytext="Bersihkan Pantai" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.5ZNgjzXF5vu" displaytext="Gamifikasi" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.5ZNgjzXF5vu.6IgxnaH0S5a" displaytext="Perang Lanun" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.69oe6CW5rBk" displaytext="Penilaian" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.69oe6CW5rBk.6kRkQ251DgB" displaytext="Kuiz" expand="false" type="slide" />
+              </links>
+            </slidelink>
+            <slidelink slideid="_player.6Hhq6x1iI3Y" displaytext="Kesimpulan" expand="false" type="slide">
+              <links>
+                <slidelink slideid="_player.6Hhq6x1iI3Y.5ttmnAUnula" displaytext="Nota Penting" expand="false" type="slide" />
+                <slidelink slideid="_player.6Hhq6x1iI3Y.5vL1ZiZ9t9L" displaytext="Peta Minda" expand="false" type="slide" />
+              </links>
+            </slidelink>
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6mUTznN6PDn" displaytext="PENILAIAN AKHIR" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6mUTznN6PDn.5jqS6UTDjGg" displaytext="Mula" expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+  </nav_data>
+  <resource_data description="" />
+  <transcript_data />
+  <glossary_data>
+    <terms>
+      <term title="Bakelit">Plastik sintetik termoset yang digunakan untuk membuat telefon, barangan permainan kanak-kanak, radio dan barang kemas. Ia juga adalah penebat elektrik yang baik.</term>
+      <term title="Ekosistem">Satu komuniti organisma yang berinteraksi antara satu sama lain dan alam sekitarnya yang terdiri daripada unsur biotik (tumbuhan, manusia dan haiwan) dan unsur abiotik (cahaya matahari, air, udara dan tanih).</term>
+      <term title="Epoksi">Satu jenis prapolimer reaktif atau polimer yang mengandungi kumpulan epoksida.</term>
+      <term title="Guna semula">Menggunakan semula produk atau bahan yang boleh digunakan lagi.</term>
+      <term title="Kemudahan Mendapatkan Semula Bahan">Kemudahan untuk menerima, mengasingkan dan menyediakan sisa yang boleh dikitar semula.</term>
+      <term title="Kitar hayat">Proses pembuatan produk sehingga penggunaan dan pelupusan akhir produk.</term>
+      <term title="Kitar semula">Kaedah atau teknik memproses bahan yang boleh dikitar semula seperti aluminium, kaca, kertas dan plastik supaya dapat dijadikan bahan baharu.</term>
+      <term title="Leptospirosis">Penyakit berjangkit yang disebabkan oleh bakteria Leptospira yang menular kepada manusia melalui binatang seperti tikus atau melalui penggunaan air yang tercemar olehnya.</term>
+      <term title="Lestari">Usaha untuk mengekalkan dan memelihara keaslian dari aspek sosial, ekonomi dan alam sekitar bagi menjamin kesinambungan warisan untuk kesejahteraan dan keharmonian generasi masa kini dan masa hadapan.</term>
+      <term title="Malaria">Penyakit demam yang disebabkan oleh kuman melalui gigitan nyamuk tiruk.</term>
+      <term title="Monomer">Molekul ringkas yang dapat bercantum dengan molekul lain untuk membentuk molekul yang lebih besar iaitu polimer.</term>
+      <term title="Nilon">Bahan sintetik yang kukuh dan kenyal serta boleh dibentuk menjadi bebenang atau gentian dan digunakan untuk membuat tali dan tekstil.</term>
+      <term title="Pelet">Sebatian berbentuk butiran.</term>
+      <term title="Pembakaran terbuka">Apa-apa kebakaran, pembakaran atau pembaraan yang berlaku di udara bebas secara tidak terkawal.</term>
+      <term title="Penebat">Sesuatu yang digunakan untuk menyekat haba atau elekrik supaya tidak mengalir ke tempat lain.</term>
+      <term title="Pengasingan sisa pepejal di punca">Pengasingan sisa pepejal di peringkat awal (rumah, pejabat, sekolah) kepada bahan yang boleh dikitar semula dan tidak boleh dikitar semula.</term>
+      <term title="Pengurangan">Mengurangkan penjanaan sisa sebelum dan semasa menggunakan sesuatu produk.</term>
+      <term title="Polietilena">Sejenis resin sintetik yang liat, ringan, dan fleksibel terhasil daripada monomer etilena yang biasa digunakan untuk menghasilkan beg plastik, bekas makanan dan pembungkusan lain.</term>
+      <term title="Polietilena tereftalat">Sejenis plastik yang selalu digunakan untuk membentuk gentian polietilena.</term>
+      <term title="Polimer">Sebatian yang molekulnya terbentuk daripada penyatuan molekul-molekul kecil yang berulang-ulang.</term>
+      <term title="Politetrafluoroetilena">Sejenis plastik yang liat dan sering digunakan untuk menyalut permukaan dalaman peralatan memasak tidak melekat (non-stick) dan galas bebola.</term>
+      <term title="Polivinil klorida">Sejenis plastik yang liat dan tahan rintangan kimia yang sering digunakan dalam pembuatan paip dan kemasan lantai.</term>
+      <term title="Resin Melamin">Sejenis plastik termoset yang dihasilkan daripada melamin dan formaldehid.</term>
+      <term title="Sampah laut">Sampah yang terkumpul di lautan berasal daripada aktiviti manusia di tepi pantai, sungai atau laut serta yang dibawa melalui sungai, sistem pembentungan, banjir atau angin.</term>
+      <term title="Sintetik">Diperbuat daripada bahan kimia atau bahan tiruan dan bukan daripada sumber semula jadi.</term>
+      <term title="Sisa pepejal">Apa-apa benda dalam bentuk pepejal yang ingin dilupuskan kerana sudah pecah, lusuh, tercemar, rosak atau selainnya. Jenis-jenis sisa pepejal adalah sisa makanan, plastik, sisa kebun, getah, kertas, besi, tekstil dan kaca.</term>
+      <term title="Termoplastik">Plastik yang boleh dibentuk semula berulang-ulang kali apabila dipanaskan.</term>
+      <term title="Termoset">Plastik yang tidak boleh dibentuk semula apabila dicairkan.</term>
+      <term title="Vektor">Haiwan yang mengandungi parasit berbahaya yang memindahkan parasit tersebut kepada organisma lain (manusia dan sebagainya) sehingga mengakibatkan jangkitan penyakit kepada organisma lain itu.</term>
+    </terms>
+  </glossary_data>
+</bwFrame>
